@@ -9,11 +9,14 @@ const jetbrains = JetBrains_Mono({
   display: "swap",
 });
 
-const SITE_TITLE = "Almaaz Ahmed | Full-Stack Developer (Java + Node)";
+const SITE_URL = "https://almaaz-ahmed.vercel.app";
+const SITE_TITLE =
+  "Almaaz Ahmed — Full-Stack Software Developer (Java + Node)";
 const SITE_DESC =
-  "Full-Stack Software Developer with 2+ years shipping government digital platforms and high-traffic e-commerce systems across Spring Boot microservices and Node.js / Next.js stacks.";
+  "Full-Stack Software Developer (2+ yrs) shipping government platforms and e-commerce systems on Spring Boot and Node.js / Next.js stacks. Sub-100ms latency.";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: SITE_TITLE,
   description: SITE_DESC,
   icons: {
