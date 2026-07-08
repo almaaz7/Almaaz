@@ -25,7 +25,7 @@ const PROJECTS: Project[] = [
     image: "/project-undp-jk.png",
     href: "https://sdg.jk.gov.in/",
     accent: "accent-violet",
-    tags: ["Laravel", "Typesense", "Nginx"],
+    tags: ["Django", "Typesense", "Nginx"],
   },
   {
     title: "UNDP Mizoram",
@@ -33,7 +33,7 @@ const PROJECTS: Project[] = [
     image: "/project-undp-mizoram.png",
     href: "https://sdgdashboard.mizoram.gov.in/",
     accent: "accent-violet",
-    tags: ["Laravel", "MySQL", "Linux"],
+    tags: ["Django", "MySQL", "Linux"],
   },
   {
     title: "JSI KMS",
@@ -41,7 +41,7 @@ const PROJECTS: Project[] = [
     image: "/project-jsi-kms.png",
     href: "https://kms.jsiindia.in/JSI-DMS/",
     accent: "secondary",
-    tags: ["Laravel", "Typesense", "1M+ rows"],
+    tags: ["Django", "Typesense", "1M+ rows"],
   },
   {
     title: "Darveys",
@@ -49,7 +49,7 @@ const PROJECTS: Project[] = [
     image: "/project-darveys.png",
     href: "https://www.darveys.com/",
     accent: "secondary",
-    tags: ["React.js", "Laravel", "Redis"],
+    tags: ["React.js", "Django", "Redis"],
   },
 ];
 

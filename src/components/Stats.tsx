@@ -14,14 +14,15 @@ export default function Stats() {
             _EXECUTION_LOG
           </h3>
           <p className="font-body-md text-on-surface leading-relaxed italic text-base md:text-lg pr-12 md:pr-16">
-            &quot;Two years of production work across e-commerce and government
-            platforms — Redis caching, Typesense search, RabbitMQ event flows.
-            Sub-100ms latency targets, zero-downtime cutovers.&quot;
+            &quot;Two and a half years of production work across e-commerce and
+            government platforms — Python / Django REST services, Celery
+            pipelines, Redis caching, Typesense search, and RabbitMQ event
+            flows. Sub-100ms latency targets, zero-downtime cutovers.&quot;
           </p>
         </div>
         <div className="glass-card p-6 md:p-10 rounded-2xl flex flex-col justify-center border-l-4 border-l-primary group depth-shadow">
           <div className="text-primary text-4xl md:text-5xl font-black mb-2 tracking-tighter neon-glow-primary group-hover:scale-110 transition-transform origin-left">
-            <CountUp to={2} suffix="+Y" suffixClassName="text-2xl ml-1" />
+            <CountUp to={2.5} suffix="+Y" suffixClassName="text-2xl ml-1" />
           </div>
           <div className="font-label-caps text-[11px] text-on-surface-variant uppercase tracking-widest font-bold">
             Production Ops

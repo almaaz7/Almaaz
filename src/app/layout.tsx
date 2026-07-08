@@ -11,9 +11,9 @@ const jetbrains = JetBrains_Mono({
 
 const SITE_URL = "https://almaaz-ahmed.vercel.app";
 const SITE_TITLE =
-  "Almaaz Ahmed — Full-Stack Software Developer (Java + Node)";
+  "Almaaz Ahmed — Full-Stack Software Developer (Python · Node · Java)";
 const SITE_DESC =
-  "Full-Stack Software Developer (2+ yrs) shipping government platforms and e-commerce systems on Spring Boot and Node.js / Next.js stacks. Sub-100ms latency.";
+  "Full-Stack Software Developer (2.5+ yrs) shipping government platforms and e-commerce systems on Python / Django, Node.js / Next.js, and Spring Boot — with LLM / RAG integration. Sub-100ms latency.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Almaaz Ahmed — Full-Stack Developer (Java + Node)",
+        alt: "Almaaz Ahmed — Full-Stack Developer (Python · Node · Java)",
       },
     ],
   },

@@ -47,26 +47,30 @@ export default function Hero() {
           </h1>
           <p className="font-body-lg text-on-surface-variant max-w-2xl mb-8 md:mb-10 opacity-90 leading-relaxed text-base md:text-lg px-2">
             <span className="font-code text-secondary text-xs sm:text-sm block mb-4 uppercase tracking-[0.3em] font-bold neon-glow-secondary">
-              Full-Stack Developer // Java + Node // 2+ YRS
+              Full-Stack Developer // Python · Node · Java // 2.5+ YRS
             </span>
             Engineering government digital platforms and high-traffic
-            e-commerce systems across{" "}
-            <span className="text-white font-bold">Spring Boot</span>{" "}
-            microservices and{" "}
-            <span className="text-white font-bold">Node.js + Next.js</span>{" "}
-            stacks — sub-100ms latency, zero-downtime cutovers.
+            e-commerce systems on{" "}
+            <span className="text-white font-bold">Python / Django</span>{" "}
+            back-ends with{" "}
+            <span className="text-white font-bold">React + Next.js</span>{" "}
+            front-ends — plus Spring Boot &amp; Node.js microservices, at
+            sub-100ms latency with zero-downtime cutovers.
           </p>
 
           {/* Dual-stack pill row */}
           <div className="flex flex-wrap items-center justify-center gap-2 md:gap-3 mb-8 md:mb-10">
             <span className="font-code text-[10px] md:text-[11px] uppercase tracking-widest text-primary bg-primary/10 border border-primary/30 px-3 py-1 rounded-full">
-              JAVA / SPRING BOOT
+              PYTHON / DJANGO
             </span>
             <span className="font-code text-[10px] md:text-[11px] uppercase tracking-widest text-secondary bg-secondary/10 border border-secondary/30 px-3 py-1 rounded-full">
               NODE / NEXT.JS
             </span>
             <span className="font-code text-[10px] md:text-[11px] uppercase tracking-widest text-accent-violet bg-accent-violet/10 border border-accent-violet/30 px-3 py-1 rounded-full">
-              MICROSERVICES
+              JAVA / SPRING BOOT
+            </span>
+            <span className="font-code text-[10px] md:text-[11px] uppercase tracking-widest text-primary-fixed-dim bg-white/5 border border-white/10 px-3 py-1 rounded-full">
+              AI · LLM / RAG
             </span>
           </div>
 
@@ -82,25 +86,14 @@ export default function Hero() {
             </a>
             <a
               className="border-2 border-primary/40 text-primary px-5 md:px-8 py-3.5 md:py-4 rounded-xl font-label-caps text-label-caps text-center hover:bg-primary/10 hover:border-primary transition-all backdrop-blur-md depth-shadow flex items-center justify-center gap-2"
-              href="/resume-java.pdf"
+              href="/Almaaz_Ahmed_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
             >
               <span className="material-symbols-outlined text-base">
                 description
               </span>
-              RESUME.JAVA
-            </a>
-            <a
-              className="border-2 border-secondary/40 text-secondary px-5 md:px-8 py-3.5 md:py-4 rounded-xl font-label-caps text-label-caps text-center hover:bg-secondary/10 hover:border-secondary transition-all backdrop-blur-md depth-shadow flex items-center justify-center gap-2"
-              href="/resume-node.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <span className="material-symbols-outlined text-base">
-                description
-              </span>
-              RESUME.NODE
+              RESUME
             </a>
           </div>
         </div>

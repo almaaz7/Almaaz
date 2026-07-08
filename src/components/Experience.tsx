@@ -49,13 +49,14 @@ const VELOCITY_PROJECTS: Project[] = [
     accent: "accent-violet",
     description: (
       <>
-        Shipped full-stack Laravel apps for UNDP J&amp;K, UNDP Mizoram, and the
+        Shipped full-stack Django apps for UNDP J&amp;K, UNDP Mizoram, and the
         JSI KMS enterprise platform. Engineered Typesense collections indexing{" "}
         <span className="text-accent-violet">1M+ rows</span> with sub-50ms
-        full-text search replacing MySQL LIKE queries.
+        full-text search replacing MySQL LIKE queries, backed by Celery
+        re-indexing pipelines.
       </>
     ),
-    tags: ["LARAVEL", "TYPESENSE", "NGINX", "LINUX"],
+    tags: ["DJANGO", "DRF", "CELERY", "TYPESENSE"],
     links: [
       { label: "UNDP J&K", href: "https://sdg.jk.gov.in/" },
       { label: "UNDP Mizoram", href: "https://sdgdashboard.mizoram.gov.in/" },
@@ -67,13 +68,13 @@ const VELOCITY_PROJECTS: Project[] = [
     accent: "tertiary",
     description: (
       <>
-        Built React.js storefronts and Laravel APIs powering 200K+ members and
-        125+ global brands. Cut checkout latency by{" "}
-        <span className="text-on-surface">200–400ms</span> via Redis session
-        store and queue-offloaded transactional emails.
+        Built a React.js storefront and Django REST APIs powering 200K+ members
+        and 125+ global brands. Cut inventory-sync latency by{" "}
+        <span className="text-on-surface">200–400ms</span> via a Redis-backed
+        Celery worker pipeline and Redis session store.
       </>
     ),
-    tags: ["REACT_JS", "LARAVEL", "REDIS", "MYSQL"],
+    tags: ["REACT_JS", "DJANGO", "CELERY", "REDIS"],
     links: [{ label: "darveys.com", href: "https://www.darveys.com/" }],
   },
 ];

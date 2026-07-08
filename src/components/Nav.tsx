@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 
 const LINKS = [
   { href: "#work", id: "work", label: "WORK" },
@@ -9,26 +9,11 @@ const LINKS = [
   { href: "#contact", id: "contact", label: "CONTACT" },
 ];
 
-const RESUMES = [
-  {
-    href: "/resume-node.pdf",
-    label: "RESUME.NODE",
-    sub: "Node.js / Next.js / TypeScript",
-    accent: "text-primary",
-  },
-  {
-    href: "/resume-java.pdf",
-    label: "RESUME.JAVA",
-    sub: "Spring Boot / Microservices",
-    accent: "text-secondary",
-  },
-];
+const RESUME_HREF = "/Almaaz_Ahmed_Resume.pdf";
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
-  const [resumeOpen, setResumeOpen] = useState(false);
   const [active, setActive] = useState("work");
-  const resumeRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const onResize = () => {
@@ -37,20 +22,6 @@ export default function Nav() {
     window.addEventListener("resize", onResize);
     return () => window.removeEventListener("resize", onResize);
   }, []);
-
-  useEffect(() => {
-    const onDocClick = (e: MouseEvent) => {
-      if (
-        resumeOpen &&
-        resumeRef.current &&
-        !resumeRef.current.contains(e.target as Node)
-      ) {
-        setResumeOpen(false);
-      }
-    };
-    document.addEventListener("mousedown", onDocClick);
-    return () => document.removeEventListener("mousedown", onDocClick);
-  }, [resumeOpen]);
 
   useEffect(() => {
     const sections = LINKS.map((l) => document.getElementById(l.id)).filter(
@@ -125,52 +96,18 @@ export default function Nav() {
             </a>
           </div>
 
-          {/* Resume dropdown (desktop only) */}
-          <div ref={resumeRef} className="hidden md:block relative">
-            <button
-              type="button"
-              onClick={() => setResumeOpen((v) => !v)}
-              aria-expanded={resumeOpen}
-              aria-haspopup="true"
-              className="bg-primary text-on-primary px-4 lg:px-5 py-2 rounded-lg font-label-caps text-[10px] font-bold hover:brightness-125 transition-all duration-300 active:scale-95 shadow-lg shadow-primary/30 flex items-center gap-1.5 whitespace-nowrap"
-            >
-              RESUME
-              <span
-                className={`material-symbols-outlined text-base transition-transform ${
-                  resumeOpen ? "rotate-180" : ""
-                }`}
-              >
-                expand_more
-              </span>
-            </button>
-            {resumeOpen && (
-              <div
-                className="absolute right-0 mt-2 w-64 rounded-xl border border-primary/20 bg-surface-container-low/95 backdrop-blur-xl shadow-2xl shadow-primary/20 p-2 z-50"
-                role="menu"
-              >
-                {RESUMES.map((r) => (
-                  <a
-                    key={r.href}
-                    href={r.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={() => setResumeOpen(false)}
-                    className="flex flex-col gap-0.5 px-3 py-2.5 rounded-lg hover:bg-primary/10 transition-colors group"
-                    role="menuitem"
-                  >
-                    <span
-                      className={`font-label-caps text-[11px] font-bold tracking-[0.15em] ${r.accent}`}
-                    >
-                      {r.label}
-                    </span>
-                    <span className="text-[11px] text-on-surface-variant group-hover:text-on-surface">
-                      {r.sub}
-                    </span>
-                  </a>
-                ))}
-              </div>
-            )}
-          </div>
+          {/* Resume (desktop only) */}
+          <a
+            href={RESUME_HREF}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden md:flex bg-primary text-on-primary px-4 lg:px-5 py-2 rounded-lg font-label-caps text-[10px] font-bold hover:brightness-125 transition-all duration-300 active:scale-95 shadow-lg shadow-primary/30 items-center gap-1.5 whitespace-nowrap"
+          >
+            RESUME
+            <span className="material-symbols-outlined text-base">
+              description
+            </span>
+          </a>
 
           <button
             type="button"
@@ -216,24 +153,19 @@ export default function Nav() {
               );
             })}
             <div className="pt-3 border-t border-white/5 flex flex-col gap-2">
-              {RESUMES.map((r) => (
-                <a
-                  key={r.href}
-                  href={r.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center justify-between px-4 py-2.5 rounded-lg border border-primary/20 hover:bg-primary/10 transition-colors"
-                >
-                  <span
-                    className={`font-label-caps text-[11px] font-bold tracking-[0.15em] ${r.accent}`}
-                  >
-                    {r.label}
-                  </span>
-                  <span className="material-symbols-outlined text-base text-on-surface-variant">
-                    download
-                  </span>
-                </a>
-              ))}
+              <a
+                href={RESUME_HREF}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between px-4 py-2.5 rounded-lg border border-primary/20 hover:bg-primary/10 transition-colors"
+              >
+                <span className="font-label-caps text-[11px] font-bold tracking-[0.15em] text-primary">
+                  RESUME
+                </span>
+                <span className="material-symbols-outlined text-base text-on-surface-variant">
+                  download
+                </span>
+              </a>
             </div>
             <div className="flex gap-5 pt-2">
               <a

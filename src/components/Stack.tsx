@@ -11,13 +11,14 @@ const GROUPS: Group[] = [
     accent: "primary",
     glow: "primary",
     items: [
-      "Spring Boot",
-      "Spring Security",
-      "JPA / Hibernate",
+      "Python",
+      "Django",
+      "Django REST Framework",
+      "Celery",
+      "FastAPI",
       "Node.js",
       "Express.js",
-      "Next.js",
-      "Laravel",
+      "Spring Boot",
     ],
   },
   {
@@ -29,7 +30,19 @@ const GROUPS: Group[] = [
   {
     label: "PERSISTENCE_LAYER",
     accent: "accent-violet",
-    items: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Typesense"],
+    items: [
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Redis",
+      "Typesense",
+      "SQLAlchemy",
+    ],
+  },
+  {
+    label: "AI_ML_LAYER",
+    accent: "secondary",
+    items: ["LLM Integration", "RAG", "MCP", "LangChain"],
   },
   {
     label: "PIPELINE_DEVOPS",
@@ -83,9 +96,12 @@ export default function Stack() {
           <span className="text-secondary font-bold">OPTIMIZATION COMPLETE</span>
         </div>
       </div>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+      <div className="columns-1 sm:columns-2 lg:columns-3 gap-6 md:gap-8 [column-fill:balance]">
         {GROUPS.map((g) => (
-          <div key={g.label} className="space-y-4 md:space-y-6">
+          <div
+            key={g.label}
+            className="space-y-4 md:space-y-6 break-inside-avoid mb-8 md:mb-10"
+          >
             <h3
               className={`font-label-caps text-[12px] ${TEXT[g.accent]} flex items-center gap-2 font-bold ${
                 g.glow === "primary"
